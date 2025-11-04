@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🔒 Ashok Kumar | Cybersecurity Enthusiast</title>
+  <link rel="icon" href="C:\Users\Harshini\Documents\OIP.jpg" type="image/x-icon" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #0b0f1a;
+      color: #f0f0f0;
+      scroll-behavior: smooth; /* Smooth scrolling */
+    }
+    header {
+      background: url('header-bg.jpg') no-repeat center center/cover;
+      padding: 50px 30px;
+      text-align: center;
+      color: #f0f0f0;
+      position: relative;
+    }
+    header::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: 1;
+    }
+    header h1, header p {
+      position: relative;
+      z-index: 2;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #00ffff;
+    }
+    header p {
+      font-size: 1.2em;
+      color: #ccc;
+    }
+    header p a {
+      margin: 0 15px;
+      color: #00ffff;
+      text-decoration: none;
+      font-size: 1.5em;
+    }
+    nav {
+      background-color: #121720;
+      padding: 10px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      color: #00ffff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      opacity: 0; /* Initially hidden */
+      transform: translateY(20px); /* Slide up effect */
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    section.visible {
+      opacity: 1; /* Fade in */
+      transform: translateY(0); /* Reset position */
+    }
+    h2 {
+      color: #00ffff;
+      border-bottom: 2px solid #00ffff;
+      padding-bottom: 5px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #1c2230;
+      margin-top: 40px;
+      color: #aaa;
+    }
+    a {
+      color: #00ffff;
+    }
+    h2 i {
+      margin-right: 8px;
+    }
+
+    /* Skills Section */
+    .skills-container, .projects-container, .experience-container, .certifications-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .skill-item, .project-item, .experience-item, .certification-item {
+      flex: 1 1 200px;
+      max-width: 320px;
+      background: linear-gradient(135deg, #1f2a38, #0f1a25);
+      border: 1px solid #00ffff50;
+      border-radius: 15px;
+      padding: 20px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 0 10px #00ffff30;
+    }
+
+    .skill-item:hover, .project-item:hover, .experience-item:hover, .certification-item:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 20px #00ffff90;
+    }
+
+    .skill-item i, .project-item i, .experience-item i, .certification-item i {
+      font-size: 2em;
+      color: #00ffff;
+      margin-bottom: 10px;
+    }
+
+    .skill-item h3, .project-item h3, .experience-item h3, .certification-item h3 {
+      color: #00ffff;
+      margin: 10px 0 5px;
+    }
+
+    .skill-item p, .project-item p, .experience-item p, .certification-item p {
+      font-size: 0.95em;
+      color: #ccc;
+    }
+
+    .experience-item ul {
+      text-align: left;
+      color: #ccc;
+      font-size: 0.95em;
+    }
+
+    .experience-item ul li {
+      margin-bottom: 5px;
+    }
+
+    /* Up and Down Buttons */
+    .scroll-buttons {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .scroll-buttons button {
+      background-color: #00ffff;
+      color: #121720;
+      border: none;
+      border-radius: 50%;
+      width: 50px;
+      height: 50px;
+      font-size: 1.5em;
+      cursor: pointer;
+      box-shadow: 0 0 10px #00ffff50;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .scroll-buttons button:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 20px #00ffff90;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Ashok Kumar</h1>
+    <p>Cybersecurity Enthusiast</p>
+    <p>
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ashokkumarguravasala@gmail.com&su=Subject+Here&body=Message+Here" target="_blank"> <i class="fas fa-envelope">
+</i></a>
+      <a href="mobile:+91 7093637574" title="Phone"><i class="fas fa-phone"></i></a>
+      <a href="https://linkedin.com/in/ashok-kumar-70309a24a" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/0xAshokkumar" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+    </p>
+  </header>
+
+  <nav style="background: linear-gradient(90deg, #121720, #1c2230); padding: 15px; text-align: center; position: sticky; top: 0; z-index: 10; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);">
+    <a href="#about" style="color: #00ffff; text-decoration: none; margin: 0 20px; font-weight: bold; font-size: 1.1em; transition: color 0.3s ease, transform 0.3s ease;" onmouseover="this.style.color='#ffffff'; this.style.transform='scale(1.1)';" onmouseout="this.style.color='#00ffff'; this.style.transform='scale(1)';">About</a>
+    <a href="#skills" style="color: #00ffff; text-decoration: none; margin: 0 20px; font-weight: bold; font-size: 1.1em; transition: color 0.3s ease, transform 0.3s ease;" onmouseover="this.style.color='#ffffff'; this.style.transform='scale(1.1)';" onmouseout="this.style.color='#00ffff'; this.style.transform='scale(1)';">Skills</a>
+    <a href="#projects" style="color: #00ffff; text-decoration: none; margin: 0 20px; font-weight: bold; font-size: 1.1em; transition: color 0.3s ease, transform 0.3s ease;" onmouseover="this.style.color='#ffffff'; this.style.transform='scale(1.1)';" onmouseout="this.style.color='#00ffff'; this.style.transform='scale(1)';">Projects</a>
+    <a href="#experience" style="color: #00ffff; text-decoration: none; margin: 0 20px; font-weight: bold; font-size: 1.1em; transition: color 0.3s ease, transform 0.3s ease;" onmouseover="this.style.color='#ffffff'; this.style.transform='scale(1.1)';" onmouseout="this.style.color='#00ffff'; this.style.transform='scale(1)';">Experience</a>
+    <a href="#certifications" style="color: #00ffff; text-decoration: none; margin: 0 20px; font-weight: bold; font-size: 1.1em; transition: color 0.3s ease, transform 0.3s ease;" onmouseover="this.style.color='#ffffff'; this.style.transform='scale(1.1)';" onmouseout="this.style.color='#00ffff'; this.style.transform='scale(1)';">Certifications</a>
+  </nav>
+
+  <section id="about" style="background: linear-gradient(135deg, #1c2230, #121720); color: #f0f0f0; padding: 30px; border-radius: 10px; box-shadow: 0 0 15px rgba(0, 255, 255, 0.2); margin: 40px auto; max-width: 900px;">
+    <h2 style="text-align: center; color: #00ffff; font-size: 2em; margin-bottom: 20px;"><i class="fas fa-user"></i> About Me</h2>
+    <div style="background: rgba(255, 255, 255, 0.05); border: 1px solid #00ffff50; border-radius: 10px; padding: 20px; box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);">
+      <p style="line-height: 1.8; font-size: 1.1em; text-align: justify;">
+        Hello! I'm Ashok Kumar, Ever since I discovered the world of cybersecurity, I’ve been fascinated by the challenge of understanding how systems and networks work—and finding ways to make them safer. I thrive on analyzing complex environments, detecting potential vulnerabilities, and responding to security threats before they become serious issues. My experience spans SOC operations, log analysis, threat detection, incident response, and penetration testing of web applications and networks (OWASP Top 10). I regularly work with tools like Splunk, Seceon, Wireshark, Nmap, Burp Suite, and Python to uncover security gaps and recommend practical solutions.
+      </p>
+      <p style="line-height: 1.8; font-size: 1.1em; text-align: justify;">
+       I’m driven by curiosity and a desire to continuously learn. Every new challenge is an opportunity to grow and apply my knowledge to real-world cybersecurity problems. I enjoy collaborating on projects where I can contribute meaningfully while sharpening my skills. My goal is to help organizations protect their systems and data, while developing into a well-rounded cybersecurity professional who makes a tangible impact in the field.
+        </p>
+      <p style="line-height: 1.8; font-size: 1.1em; text-align: center; font-weight: bold; color: #00ffff;">
+        Let's connect and work together to make the digital world a safer place!
+      </p>
+    </div>
+  </section>
+
+  <section id="skills" style="background: linear-gradient(135deg, #1c2230, #121720); color: #f0f0f0; padding: 30px; border-radius: 10px; box-shadow: 0 0 15px rgba(0, 255, 255, 0.2); margin: 40px auto; max-width: 900px;">
+    <h2 style="text-align: center; color: #00ffff; font-size: 2em; margin-bottom: 20px;"><i class="fas fa-tools"></i> Skills</h2>
+    <div style="background: rgba(255, 255, 255, 0.05); border: 1px solid #00ffff50; border-radius: 10px; padding: 20px; box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);">
+      <div class="skills-container">
+        <div class="skill-item">
+          <i class="fas fa-code"></i>
+          <h3>Languages</h3>
+          <p>Python, Bash, SQL</p>
+        </div>
+        <div class="skill-item">
+          <i class="fas fa-lock"></i>
+          <h3>Security Concepts</h3>
+          <p>TCP/IP, VPN,Firewall, IDS,IPS, CIA Triad, Incidence Response, Malware analysis, Phishing Analysis, Cyber KillChain, MITRE ATT&CK</p>
+        </div>
+        <div class="skill-item">
+          <i class="fas fa-wrench"></i>
+          <h3>Tools</h3>
+          <p>Seceon, Splunk, SentinelOne, Splunk Universal Forwarder, Wireshark, URLscan, AbuseIPDB, VirusTotal, AnyRun,CyberChef, Nmap, Nessus, Burp Suite, Shodan, Hydra, John The Ripper, Metasploit</p>
+        </div>
+        <div class="skill-item">
+          <i class="fas fa-laptop-code"></i>
+          <h3>Platforms</h3>
+          <p>Kali Linux, Windows</p>
+        </div>
+        <div class="skill-item">
+          <i class="fas fa-users"></i>
+          <h3>Soft Skills</h3>
+          <p>  Communication skills, Analytical thinking, Problem solving, Teamwork, Adaptability</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section id="projects" style="background: linear-gradient(135deg, #1c2230, #121720); color: #f0f0f0; padding: 30px; border-radius: 10px; box-shadow: 0 0 15px rgba(0, 255, 255, 0.2); margin: 40px auto; max-width: 900px;">
+    <h2 style="text-align: center; color: #00ffff; font-size: 2em; margin-bottom: 20px;"><i class="fas fa-folder-open"></i> Projects</h2>
+    <div style="background: rgba(255, 255, 255, 0.05); border: 1px solid #00ffff50; border-radius: 10px; padding: 20px; box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);">
+      <div class="projects-container">
+        <div class="project-item">
+          <h3>🔐 VAPT (Vulnerability Assessment & Penetration Testing)</h3>
+          <p>Simulated attacks on networks and apps to find vulnerabilities like SQLi and XSS. Tools used: Kali Linux, Metasploit, Nmap, Burp Suite.</p>
+        </div>
+        <div class="project-item">
+          <h3>🛡️ Web Application Security Assessment</h3>
+          <p>Audited a web app for XSS, CSRF, SQLi using OWASP ZAP & Burp Suite. Applied secure coding practices.</p>
+        </div>
+        <div class="project-item">
+          <h3>SOC Alert Monitoring & Incident Response (Simulated Environment)</h3>
+          <p>Set up a Splunk / ELK stack lab to monitor logs from Windows and Linux systems. Created detection rules for suspicious login attempts, brute force activity, and malware behavior. Prepared incident reports and escalations following SOC procedures.</p>
+        </div>
+        <div class="project-item">
+          <h3>🔑 Text Encryption & Decryption</h3>
+          <p>Implemented AES & RSA algorithms in Python for secure communication.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section id="experience" style="background: linear-gradient(135deg, #1c2230, #121720); color: #f0f0f0; padding: 30px; border-radius: 10px; box-shadow: 0 0 15px rgba(0, 255, 255, 0.2); margin: 40px auto; max-width: 900px;">
+    <h2 style="text-align: center; color: #00ffff; font-size: 2em; margin-bottom: 20px;"><i class="fas fa-briefcase"></i> Professional Experience</h2>
+    <div style="background: rgba(255, 255, 255, 0.05); border: 1px solid #00ffff50; border-radius: 10px; padding: 20px; box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);">
+      <div class="experience-container">
+        <h3>Cybersecurity Intern – Slashmark</h3>
+        <p>Analyzed logs using Python and SQL, identified vulnerabilities in simulated environments, detected XSS, SQLi, CSRF threats, and helped with mitigation strategies.</p>
+      </div>
+    </div>
+  </section>
+  
+  <section id="certifications" style="background: linear-gradient(135deg, #1c2230, #121720); color: #f0f0f0; padding: 30px; border-radius: 10px; box-shadow: 0 0 15px rgba(0, 255, 255, 0.2); margin: 40px auto; max-width: 900px;">
+    <h2 style="text-align: center; color: #00ffff; font-size: 2em; margin-bottom: 20px;"><i class="fas fa-certificate"></i> Certifications</h2>
+    <div style="background: rgba(255, 255, 255, 0.05); border: 1px solid #00ffff50; border-radius: 10px; padding: 20px; box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);">
+      <div class="certifications-container">
+        <div class="certification-item">
+          <h3>Ethical Hacking Masterclass</h3>
+          <p>Comprehensive training on ethical hacking techniques and tools.</p>
+        </div>
+        <div class="certification-item">
+          <h3>Cybersecurity Virtual Internship (Forage)</h3>
+          <p>Hands-on experience in cybersecurity concepts and threat mitigation.</p>
+        </div>
+        <div class="certification-item">
+          <h3>Malware Attack Simulation (Forage)</h3>
+          <p>Simulated malware attacks and analyzed their impact on systems.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download Resume Button -->
+<div style="text-align: center; margin-top: 20px;">
+    <a href="Resume _ Guravasala Ashokkumar.pdf" download="Ashok_Kumar_Resume">
+      <button style="background-color: #00ffff; color: #121720; border: none; border-radius: 5px; padding: 10px 20px; font-size: 1em; cursor: pointer; box-shadow: 0 0 10px #00ffff50; transition: transform 0.3s ease, box-shadow 0.3s ease;" title="Download Resume" onmouseover="this.style.boxShadow='0 0 20px #00ffff90'; this.style.transform='scale(1.1)';" onmouseout="this.style.boxShadow='0 0 10px #00ffff50'; this.style.transform='scale(1)';">
+        Download Resume
+      </button>
+    </a>
+  </div>
+
+  <footer>
+    &copy; 2025 Ashok Kumar | Built with 💻 & passion for cybersecurity
+  </footer>
+
+  <!-- Scroll Buttons -->
+  <div class="scroll-buttons">
+    <button onclick="scrollToTop()" title="Scroll to Top"><i class="fas fa-arrow-up"></i></button>
+    <button onclick="scrollToBottom()" title="Scroll to Bottom"><i class="fas fa-arrow-down"></i></button>
+  </div>
+
+  <script>
+    // Add scroll effect for sections
+    const sections = document.querySelectorAll('section');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    sections.forEach(section => {
+      observer.observe(section);
+    });
+
+    // Scroll to top function
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Scroll to bottom function
+    function scrollToBottom() {
+      window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+    }
+  </script>
+
+</body>
+</html>
